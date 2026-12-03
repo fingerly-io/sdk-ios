@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Fingerly",
-            url: "https://maven.fingerly.io/ios/Fingerly-0.4.1.xcframework.zip",
-            checksum: "74bb15a4b72b55524f4d2cb8567037c7f76088747bb5c866dfee61eb5f7d056e"
+            url: "https://maven.fingerly.io/ios/Fingerly-0.4.2.xcframework.zip",
+            checksum: "37fc57741817a2e8834e0cb2e13a415c73f9bd9970aea41304d2f28753ee7838"
         ),
     ]
 )
